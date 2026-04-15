@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex2"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 08:26:46 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTIzOzIwMjYtMDQtMTU7IjA3OjUzOjE0ICI7MjI5OA=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTIzOzIwMjYtMDQtMTU7IjA4OjI2OjQ2ICI7MTsyNDEy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="precoCompra, valorNovo, desconto, cashback, valorTotal" type="Real" array="False" size=""/>
+            <output expression="&quot; coloque o valor da compra&quot;" newline="True"/>
+            <input variable="precoCompra"/>
+            <if expression="precoCompra &gt;= 150">
+                <then>
+                    <assign variable="desconto" expression="precoCompra *2/100"/>
+                    <assign variable="valorTotal" expression="precoCompra - desconto"/>
+                    <output expression="&quot; O desconto foi de R$&quot; &amp;desconto&amp; &quot; e o valor total da compra ser&#225; de R$&quot; &amp;valorTotal" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="cashback" expression="precoCompra * 2/100"/>
+                    <output expression="&quot; o valor da compra ser&#225; R$&quot; &amp;precoCompra&amp; &quot; e o cashback &#233; de &quot;&amp;cashback" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
