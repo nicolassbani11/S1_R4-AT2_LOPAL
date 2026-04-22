@@ -1,14 +1,14 @@
 let precoCompra = Number(prompt("coloque o valor da conta"));
-let desconto = precoCompra-(precoCompra*0.02);
-let cashback = precoCompra - desconto
 
-if isNaN (precoCompra >= 150) {
+if (isNaN(precoCompra)) {
   alert ("você não é um numero");  
+} else if (precoCompra >= 150) {
+    let desconto = precoCompra - (precoCompra * 0.02);
+    alert("o valor do desconto é de " + desconto);
 } else {
-    alert ("o desconto foi de ");
-} else {
-    alert ("o valor da conta será de");
+    alert("o valor será de " + precoCompra);
 }
+
 
   
   
