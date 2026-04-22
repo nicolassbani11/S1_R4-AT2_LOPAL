@@ -1,14 +1,9 @@
-let precoCompra = Number(prompt("coloque o valor da conta"));
+let altura = Number(prompt("Qual é a sua altura"));
 
-if (isNaN(precoCompra)) {
-  alert ("você não é um numero");  
-} else if (precoCompra >= 150) {
-    let desconto = precoCompra - (precoCompra * 0.02);
-    alert("o valor do desconto é de " + desconto);
+if (isNaN(altura)) {
+    alert("você não é um número");
+} else if (altura >= 1.40) {
+    alert("pode entrar no brinquedo");
 } else {
-    alert("o valor será de " + precoCompra);
+    alert("você não pode entrar no brinquedo");
 }
-
-
-  
-  
