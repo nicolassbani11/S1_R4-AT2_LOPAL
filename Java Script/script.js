@@ -1,9 +1,8 @@
-let altura = Number(prompt("Qual é a sua altura"));
+let usuarioSen = prompt("Digite a senha para acessar o sistema");
+let confirmSen = prompt("Confirme a senha digitada");
 
-if (isNaN(altura)) {
-    alert("você não é um número");
-} else if (altura >= 1.40) {
-    alert("pode entrar no brinquedo");
+if (usuarioSen == confirmSen) {
+    alert("Senha correta, acesso permitido");
 } else {
-    alert("você não pode entrar no brinquedo");
+    alert("Senha incorreta, acesso negado");
 }
